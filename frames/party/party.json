@@ -54,6 +54,45 @@
   }
  },
  "frames": {
-  "guardian": "guardian/"
+  "guardian": "guardian/",
+  "guardian_gold": "guardian_gold/"
+ },
+ "guardian_gold": {
+  "idle": {
+   "file": "guardian_gold-idle.webp",
+   "footX": 0.4496,
+   "height": 1.0,
+   "aspect": 0.6865
+  },
+  "move": {
+   "file": "guardian_gold-move.webp",
+   "footX": 0.5674,
+   "height": 0.8885,
+   "aspect": 0.8831
+  },
+  "guard": {
+   "file": "guardian_gold-guard.webp",
+   "footX": 0.5686,
+   "height": 0.9538,
+   "aspect": 0.7198
+  },
+  "attack": {
+   "file": "guardian_gold-attack.webp",
+   "footX": 0.4701,
+   "height": 0.9519,
+   "aspect": 0.9798
+  },
+  "charge": {
+   "file": "guardian_gold-charge.webp",
+   "footX": 0.4321,
+   "height": 0.92,
+   "aspect": 0.8013
+  },
+  "release": {
+   "file": "guardian_gold-release.webp",
+   "footX": 0.4603,
+   "height": 0.92,
+   "aspect": 0.9226
+  }
  }
 }
