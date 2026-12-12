@@ -52,5 +52,8 @@
    "height": 1.0,
    "aspect": 1.0978
   }
+ },
+ "frames": {
+  "guardian": "guardian/"
  }
 }
