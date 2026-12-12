@@ -1,0 +1,1964 @@
+{
+  "format": "webp",
+  "quality": {
+    "default": 88,
+    "maps_and_scenes": 82
+  },
+  "categories": {
+    "gear": [
+      {
+        "id": "gale-01",
+        "file": "gear/gale-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-02",
+        "file": "gear/gale-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-03",
+        "file": "gear/gale-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-04",
+        "file": "gear/gale-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-05",
+        "file": "gear/gale-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-06",
+        "file": "gear/gale-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-07",
+        "file": "gear/gale-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-08",
+        "file": "gear/gale-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-09",
+        "file": "gear/gale-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-10",
+        "file": "gear/gale-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-11",
+        "file": "gear/gale-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-12",
+        "file": "gear/gale-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-13",
+        "file": "gear/gale-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-14",
+        "file": "gear/gale-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-15",
+        "file": "gear/gale-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-16",
+        "file": "gear/gale-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-17",
+        "file": "gear/gale-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-18",
+        "file": "gear/gale-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-19",
+        "file": "gear/gale-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gale-20",
+        "file": "gear/gale-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-01",
+        "file": "gear/immortal-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-02",
+        "file": "gear/immortal-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-03",
+        "file": "gear/immortal-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-04",
+        "file": "gear/immortal-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-05",
+        "file": "gear/immortal-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-06",
+        "file": "gear/immortal-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-07",
+        "file": "gear/immortal-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-08",
+        "file": "gear/immortal-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-09",
+        "file": "gear/immortal-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-10",
+        "file": "gear/immortal-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-11",
+        "file": "gear/immortal-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-12",
+        "file": "gear/immortal-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-13",
+        "file": "gear/immortal-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-14",
+        "file": "gear/immortal-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-15",
+        "file": "gear/immortal-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-16",
+        "file": "gear/immortal-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-17",
+        "file": "gear/immortal-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-18",
+        "file": "gear/immortal-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-19",
+        "file": "gear/immortal-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "immortal-20",
+        "file": "gear/immortal-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-01",
+        "file": "gear/insight-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-02",
+        "file": "gear/insight-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-03",
+        "file": "gear/insight-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-04",
+        "file": "gear/insight-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-05",
+        "file": "gear/insight-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-06",
+        "file": "gear/insight-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-07",
+        "file": "gear/insight-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-08",
+        "file": "gear/insight-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-09",
+        "file": "gear/insight-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-10",
+        "file": "gear/insight-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-11",
+        "file": "gear/insight-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-12",
+        "file": "gear/insight-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-13",
+        "file": "gear/insight-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-14",
+        "file": "gear/insight-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-15",
+        "file": "gear/insight-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-16",
+        "file": "gear/insight-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-17",
+        "file": "gear/insight-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-18",
+        "file": "gear/insight-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-19",
+        "file": "gear/insight-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "insight-20",
+        "file": "gear/insight-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-01",
+        "file": "gear/iron-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-02",
+        "file": "gear/iron-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-03",
+        "file": "gear/iron-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-04",
+        "file": "gear/iron-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-05",
+        "file": "gear/iron-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-06",
+        "file": "gear/iron-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-07",
+        "file": "gear/iron-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-08",
+        "file": "gear/iron-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-09",
+        "file": "gear/iron-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-10",
+        "file": "gear/iron-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-11",
+        "file": "gear/iron-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-12",
+        "file": "gear/iron-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-13",
+        "file": "gear/iron-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-14",
+        "file": "gear/iron-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-15",
+        "file": "gear/iron-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-16",
+        "file": "gear/iron-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-17",
+        "file": "gear/iron-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-18",
+        "file": "gear/iron-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-19",
+        "file": "gear/iron-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron-20",
+        "file": "gear/iron-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-01",
+        "file": "gear/life-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-02",
+        "file": "gear/life-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-03",
+        "file": "gear/life-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-04",
+        "file": "gear/life-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-05",
+        "file": "gear/life-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-06",
+        "file": "gear/life-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-07",
+        "file": "gear/life-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-08",
+        "file": "gear/life-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-09",
+        "file": "gear/life-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-10",
+        "file": "gear/life-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-11",
+        "file": "gear/life-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-12",
+        "file": "gear/life-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-13",
+        "file": "gear/life-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-14",
+        "file": "gear/life-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-15",
+        "file": "gear/life-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-16",
+        "file": "gear/life-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-17",
+        "file": "gear/life-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-18",
+        "file": "gear/life-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-19",
+        "file": "gear/life-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "life-20",
+        "file": "gear/life-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-01",
+        "file": "gear/power-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-02",
+        "file": "gear/power-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-03",
+        "file": "gear/power-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-04",
+        "file": "gear/power-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-05",
+        "file": "gear/power-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-06",
+        "file": "gear/power-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-07",
+        "file": "gear/power-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-08",
+        "file": "gear/power-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-09",
+        "file": "gear/power-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-10",
+        "file": "gear/power-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-11",
+        "file": "gear/power-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-12",
+        "file": "gear/power-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-13",
+        "file": "gear/power-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-14",
+        "file": "gear/power-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-15",
+        "file": "gear/power-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-16",
+        "file": "gear/power-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-17",
+        "file": "gear/power-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-18",
+        "file": "gear/power-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-19",
+        "file": "gear/power-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "power-20",
+        "file": "gear/power-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-01",
+        "file": "gear/shadow-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-02",
+        "file": "gear/shadow-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-03",
+        "file": "gear/shadow-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-04",
+        "file": "gear/shadow-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-05",
+        "file": "gear/shadow-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-06",
+        "file": "gear/shadow-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-07",
+        "file": "gear/shadow-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-08",
+        "file": "gear/shadow-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-09",
+        "file": "gear/shadow-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-10",
+        "file": "gear/shadow-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-11",
+        "file": "gear/shadow-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-12",
+        "file": "gear/shadow-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-13",
+        "file": "gear/shadow-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-14",
+        "file": "gear/shadow-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-15",
+        "file": "gear/shadow-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-16",
+        "file": "gear/shadow-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-17",
+        "file": "gear/shadow-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-18",
+        "file": "gear/shadow-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-19",
+        "file": "gear/shadow-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow-20",
+        "file": "gear/shadow-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-01",
+        "file": "gear/spirit-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-02",
+        "file": "gear/spirit-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-03",
+        "file": "gear/spirit-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-04",
+        "file": "gear/spirit-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-05",
+        "file": "gear/spirit-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-06",
+        "file": "gear/spirit-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-07",
+        "file": "gear/spirit-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-08",
+        "file": "gear/spirit-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-09",
+        "file": "gear/spirit-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-10",
+        "file": "gear/spirit-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-11",
+        "file": "gear/spirit-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-12",
+        "file": "gear/spirit-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-13",
+        "file": "gear/spirit-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-14",
+        "file": "gear/spirit-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-15",
+        "file": "gear/spirit-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-16",
+        "file": "gear/spirit-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-17",
+        "file": "gear/spirit-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-18",
+        "file": "gear/spirit-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-19",
+        "file": "gear/spirit-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit-20",
+        "file": "gear/spirit-20.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-01",
+        "file": "gear/titan-01.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-02",
+        "file": "gear/titan-02.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-03",
+        "file": "gear/titan-03.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-04",
+        "file": "gear/titan-04.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-05",
+        "file": "gear/titan-05.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-06",
+        "file": "gear/titan-06.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-07",
+        "file": "gear/titan-07.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-08",
+        "file": "gear/titan-08.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-09",
+        "file": "gear/titan-09.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-10",
+        "file": "gear/titan-10.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-11",
+        "file": "gear/titan-11.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-12",
+        "file": "gear/titan-12.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-13",
+        "file": "gear/titan-13.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-14",
+        "file": "gear/titan-14.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-15",
+        "file": "gear/titan-15.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-16",
+        "file": "gear/titan-16.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-17",
+        "file": "gear/titan-17.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-18",
+        "file": "gear/titan-18.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-19",
+        "file": "gear/titan-19.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "titan-20",
+        "file": "gear/titan-20.webp",
+        "width": 112,
+        "height": 112
+      }
+    ],
+    "grade": [
+      {
+        "id": "common",
+        "file": "grade/common.webp",
+        "width": 192,
+        "height": 192
+      },
+      {
+        "id": "epic",
+        "file": "grade/epic.webp",
+        "width": 192,
+        "height": 192
+      },
+      {
+        "id": "legendary",
+        "file": "grade/legendary.webp",
+        "width": 192,
+        "height": 192
+      },
+      {
+        "id": "mythic",
+        "file": "grade/mythic.webp",
+        "width": 192,
+        "height": 192
+      },
+      {
+        "id": "rare",
+        "file": "grade/rare.webp",
+        "width": 192,
+        "height": 192
+      },
+      {
+        "id": "uncommon",
+        "file": "grade/uncommon.webp",
+        "width": 192,
+        "height": 192
+      }
+    ],
+    "hero/recovery": [
+      {
+        "id": "01",
+        "file": "hero/recovery/01.webp",
+        "width": 400,
+        "height": 344
+      },
+      {
+        "id": "02",
+        "file": "hero/recovery/02.webp",
+        "width": 400,
+        "height": 344
+      },
+      {
+        "id": "03",
+        "file": "hero/recovery/03.webp",
+        "width": 400,
+        "height": 344
+      },
+      {
+        "id": "04",
+        "file": "hero/recovery/04.webp",
+        "width": 400,
+        "height": 344
+      },
+      {
+        "id": "05",
+        "file": "hero/recovery/05.webp",
+        "width": 400,
+        "height": 344
+      },
+      {
+        "id": "06",
+        "file": "hero/recovery/06.webp",
+        "width": 400,
+        "height": 344
+      }
+    ],
+    "maps": [
+      {
+        "id": "world",
+        "file": "maps/world.webp",
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "parts": [
+      {
+        "id": "coin",
+        "file": "coin.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "gale",
+        "file": "parts/gale.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "immortal",
+        "file": "parts/immortal.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "insight",
+        "file": "parts/insight.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "iron",
+        "file": "parts/iron.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "life",
+        "file": "parts/life.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "power",
+        "file": "parts/power.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "shadow",
+        "file": "parts/shadow.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "spirit",
+        "file": "parts/spirit.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "titan",
+        "file": "parts/titan.webp",
+        "width": 96,
+        "height": 96
+      }
+    ],
+    "pets": [
+      {
+        "id": "acorn_fae",
+        "file": "pets/acorn_fae.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "basalt_turtle",
+        "file": "pets/basalt_turtle.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "bat_spirit",
+        "file": "pets/bat_spirit.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "cloud_drop",
+        "file": "pets/cloud_drop.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "downy_owl",
+        "file": "pets/downy_owl.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "ebon_qilin",
+        "file": "pets/ebon_qilin.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "ember_seed",
+        "file": "pets/ember_seed.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "eye_of_xuanwu",
+        "file": "pets/eye_of_xuanwu.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "glass_lantern",
+        "file": "pets/glass_lantern.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "ironhorn_hawk",
+        "file": "pets/ironhorn_hawk.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "jade_koi",
+        "file": "pets/jade_koi.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "obsidian_dragon",
+        "file": "pets/obsidian_dragon.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "primordial_vermilion_bird",
+        "file": "pets/primordial_vermilion_bird.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "red_eared_fox",
+        "file": "pets/red_eared_fox.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "silver_crane",
+        "file": "pets/silver_crane.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "thunder_tiger",
+        "file": "pets/thunder_tiger.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "toad_cloud",
+        "file": "pets/toad_cloud.webp",
+        "width": 224,
+        "height": 224
+      },
+      {
+        "id": "wind_magpie",
+        "file": "pets/wind_magpie.webp",
+        "width": 224,
+        "height": 224
+      }
+    ],
+    "pins/training": [
+      {
+        "id": "gale",
+        "file": "pins/training/gale.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "immortal",
+        "file": "pins/training/immortal.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "insight",
+        "file": "pins/training/insight.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "iron",
+        "file": "pins/training/iron.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "life",
+        "file": "pins/training/life.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "power",
+        "file": "pins/training/power.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "shadow",
+        "file": "pins/training/shadow.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "spirit",
+        "file": "pins/training/spirit.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "titan",
+        "file": "pins/training/titan.webp",
+        "width": 144,
+        "height": 144
+      }
+    ],
+    "pins/world": [
+      {
+        "id": "celestial",
+        "file": "pins/world/celestial.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "demon",
+        "file": "pins/world/demon.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "human",
+        "file": "pins/world/human.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "tiny",
+        "file": "pins/world/tiny.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "transcendent",
+        "file": "pins/world/transcendent.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "underworld",
+        "file": "pins/world/underworld.webp",
+        "width": 144,
+        "height": 144
+      },
+      {
+        "id": "wild",
+        "file": "pins/world/wild.webp",
+        "width": 144,
+        "height": 144
+      }
+    ],
+    "rewards": [
+      {
+        "id": "adventure",
+        "file": "rewards/adventure.webp",
+        "width": 430,
+        "height": 369
+      },
+      {
+        "id": "altar",
+        "file": "rewards/altar.webp",
+        "width": 400,
+        "height": 400
+      },
+      {
+        "id": "chest",
+        "file": "rewards/chest.webp",
+        "width": 448,
+        "height": 384
+      },
+      {
+        "id": "claimed",
+        "file": "rewards/claimed.webp",
+        "width": 448,
+        "height": 384
+      },
+      {
+        "id": "clear-laurel",
+        "file": "rewards/clear-laurel.webp",
+        "width": 448,
+        "height": 320
+      },
+      {
+        "id": "elapsed-clock",
+        "file": "rewards/elapsed-clock.webp",
+        "width": 448,
+        "height": 320
+      },
+      {
+        "id": "essence",
+        "file": "rewards/essence.webp",
+        "width": 448,
+        "height": 320
+      },
+      {
+        "id": "jade-tablet",
+        "file": "rewards/jade-tablet.webp",
+        "width": 96,
+        "height": 96
+      },
+      {
+        "id": "offline-pouch",
+        "file": "rewards/offline-pouch.webp",
+        "width": 448,
+        "height": 320
+      },
+      {
+        "id": "portal",
+        "file": "rewards/portal.webp",
+        "width": 400,
+        "height": 400
+      },
+      {
+        "id": "ranking",
+        "file": "rewards/ranking.webp",
+        "width": 430,
+        "height": 369
+      },
+      {
+        "id": "reveal-seal",
+        "file": "rewards/reveal-seal.webp",
+        "width": 400,
+        "height": 400
+      },
+      {
+        "id": "ticket",
+        "file": "rewards/ticket.webp",
+        "width": 400,
+        "height": 400
+      }
+    ],
+    "scenes": [
+      {
+        "id": "home",
+        "file": "scenes/home.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "pet-lobby",
+        "file": "scenes/pet-lobby.webp",
+        "width": 1119,
+        "height": 630
+      },
+      {
+        "id": "title",
+        "file": "scenes/title.webp",
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "spell-fx": [
+      {
+        "id": "shadow_bind",
+        "file": "spell-fx/shadow_bind.webp",
+        "width": 448,
+        "height": 336
+      },
+      {
+        "id": "small_guard",
+        "file": "spell-fx/small_guard.webp",
+        "width": 448,
+        "height": 336
+      },
+      {
+        "id": "small_mend",
+        "file": "spell-fx/small_mend.webp",
+        "width": 448,
+        "height": 336
+      },
+      {
+        "id": "spirit_bolt",
+        "file": "spell-fx/spirit_bolt.webp",
+        "width": 448,
+        "height": 336
+      }
+    ],
+    "spells": [
+      {
+        "id": "berserk",
+        "file": "spells/berserk.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "blizzard",
+        "file": "spells/blizzard.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "blood_drain",
+        "file": "spells/blood_drain.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "blood_moon",
+        "file": "spells/blood_moon.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "demon_king",
+        "file": "spells/demon_king.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "devour_all",
+        "file": "spells/devour_all.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "dragon_flame",
+        "file": "spells/dragon_flame.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "earth_split",
+        "file": "spells/earth_split.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "ember_shot",
+        "file": "spells/ember_shot.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "eternal_ward",
+        "file": "spells/eternal_ward.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "fire_wheel",
+        "file": "spells/fire_wheel.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "frost_bind",
+        "file": "spells/frost_bind.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "frost_needle",
+        "file": "spells/frost_needle.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "frozen_hell",
+        "file": "spells/frozen_hell.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "ghost_fire",
+        "file": "spells/ghost_fire.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "ghost_lantern",
+        "file": "spells/ghost_lantern.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "golden_bell",
+        "file": "spells/golden_bell.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "gust_slash",
+        "file": "spells/gust_slash.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "heaven_wrath",
+        "file": "spells/heaven_wrath.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "hell_gate",
+        "file": "spells/hell_gate.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "ice_spears",
+        "file": "spells/ice_spears.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron_skin",
+        "file": "spells/iron_skin.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "iron_will",
+        "file": "spells/iron_will.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "landslide",
+        "file": "spells/landslide.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "leech_touch",
+        "file": "spells/leech_touch.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "meteor",
+        "file": "spells/meteor.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "moon_heal",
+        "file": "spells/moon_heal.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "mud_quake",
+        "file": "spells/mud_quake.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "rebirth",
+        "file": "spells/rebirth.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "shadow_bind",
+        "file": "spells/shadow_bind.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "small_guard",
+        "file": "spells/small_guard.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "small_mend",
+        "file": "spells/small_mend.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "soul_feast",
+        "file": "spells/soul_feast.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "soul_siphon",
+        "file": "spells/soul_siphon.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spark_chain",
+        "file": "spells/spark_chain.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit_barrier",
+        "file": "spells/spirit_barrier.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spirit_bolt",
+        "file": "spells/spirit_bolt.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "spring_heal",
+        "file": "spells/spring_heal.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "star_fall",
+        "file": "spells/star_fall.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "stone_throw",
+        "file": "spells/stone_throw.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "storm_cloud",
+        "file": "spells/storm_cloud.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "swift_step",
+        "file": "spells/swift_step.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "swift_wind",
+        "file": "spells/swift_wind.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "thunder_god",
+        "file": "spells/thunder_god.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "tiger_spirit",
+        "file": "spells/tiger_spirit.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "war_cry",
+        "file": "spells/war_cry.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "whirlwind",
+        "file": "spells/whirlwind.webp",
+        "width": 112,
+        "height": 112
+      },
+      {
+        "id": "wisp_trio",
+        "file": "spells/wisp_trio.webp",
+        "width": 112,
+        "height": 112
+      }
+    ],
+    "stats": [
+      {
+        "id": "agi",
+        "file": "stats/agi.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "reflex",
+        "file": "stats/reflex.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "regen",
+        "file": "stats/regen.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "sense",
+        "file": "stats/sense.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "size",
+        "file": "stats/size.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "spirit",
+        "file": "stats/spirit.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "str",
+        "file": "stats/str.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "tough",
+        "file": "stats/tough.webp",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "id": "vit",
+        "file": "stats/vit.webp",
+        "width": 128,
+        "height": 128
+      }
+    ],
+    "terrain": [
+      {
+        "id": "celestial",
+        "file": "maps/terrain/celestial.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "demon",
+        "file": "maps/terrain/demon.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "human",
+        "file": "maps/terrain/human.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "tiny",
+        "file": "maps/terrain/tiny.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "transcendent",
+        "file": "maps/terrain/transcendent.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "underworld",
+        "file": "maps/terrain/underworld.webp",
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "id": "wild",
+        "file": "maps/terrain/wild.webp",
+        "width": 1672,
+        "height": 941
+      }
+    ]
+  },
+  "recovery_timing": "hero/recovery/timing.json"
+}

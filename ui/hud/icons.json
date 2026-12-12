@@ -1,0 +1,51 @@
+{
+ "icons": {
+  "cols": 8,
+  "rows": 4,
+  "cells": {
+   "nav-adventure": 0,
+   "nav-gear": 1,
+   "nav-heukgwi": 2,
+   "nav-lock": 3,
+   "nav-pet": 4,
+   "nav-shop": 5,
+   "nav-spell": 6,
+   "side-attend": 7,
+   "side-auto": 8,
+   "side-boss": 9,
+   "side-deal": 10,
+   "side-event": 11,
+   "side-fusion": 12,
+   "side-mail": 13,
+   "side-menu": 14,
+   "side-mission": 15,
+   "side-other-line": 16,
+   "side-power": 17,
+   "side-ranking": 18,
+   "side-settings": 19,
+   "side-speed": 20,
+   "currency-dia": 21,
+   "currency-essence": 22,
+   "currency-exp": 23,
+   "currency-gold": 24,
+   "currency-stone": 25,
+   "currency-ticket": 26
+  }
+ },
+ "faces": {
+  "cols": 5,
+  "rows": 2,
+  "cells": {
+   "heukgwi-01": 0,
+   "heukgwi-02": 1,
+   "heukgwi-03": 2,
+   "heukgwi-04": 3,
+   "heukgwi-05": 4,
+   "heukgwi-06": 5,
+   "heukgwi-07": 6,
+   "heukgwi-08": 7,
+   "heukgwi-09": 8,
+   "heukgwi-10": 9
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "guardian": {
+  "idle": {
+   "file": "guardian-idle.webp",
+   "footX": 0.4514,
+   "height": 1.0,
+   "aspect": 0.6902
+  },
+  "move": {
+   "file": "guardian-move.webp",
+   "footX": 0.5772,
+   "height": 0.8895,
+   "aspect": 0.8839
+  },
+  "guard": {
+   "file": "guardian-guard.webp",
+   "footX": 0.5669,
+   "height": 0.9547,
+   "aspect": 0.723
+  },
+  "attack": {
+   "file": "guardian-attack.webp",
+   "footX": 0.4768,
+   "height": 0.9529,
+   "aspect": 0.9829
+  },
+  "charge": {
+   "file": "guardian-charge.webp",
+   "footX": 0.4382,
+   "height": 0.92,
+   "aspect": 0.801
+  },
+  "release": {
+   "file": "guardian-release.webp",
+   "footX": 0.4596,
+   "height": 0.92,
+   "aspect": 0.9243
+  }
+ },
+ "berserker_black_red": {
+  "idle": {
+   "file": "berserker_black_red-idle.webp",
+   "footX": 0.4613,
+   "height": 1.0,
+   "aspect": 1.0936
+  }
+ },
+ "berserker_white_red": {
+  "idle": {
+   "file": "berserker_white_red-idle.webp",
+   "footX": 0.4603,
+   "height": 1.0,
+   "aspect": 1.0978
+  }
+ }
+}
