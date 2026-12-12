@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>귀생</title>
+<style>html,body{margin:0;height:100%;background:#0b0a10;display:grid;place-items:center}img{width:min(60vw,360px)}</style>
+</head><body><img src="ui/title/logo.webp" alt="귀생">
+<script>
+// 앱 시작점: 최신 빌드 번호를 캐시 없이 확인하고 그 빌드로 연다(수정 사항이 거의 바로 보이게).
+// 확인이 안 되면(오프라인 등) 그냥 연다.
+const go = (v) => location.replace('index.html' + (v ? '?v=' + encodeURIComponent(v) : ''));
+fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })
+  .then((r) => (r.ok ? r.text() : '')).then((t) => go(t.trim().split(/\s+/)[0])).catch(() => go(''));
+setTimeout(() => go(''), 4000);
+</script></body></html>
