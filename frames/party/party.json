@@ -1,98 +1,100 @@
 {
- "guardian": {
-  "idle": {
-   "file": "guardian-idle.webp",
-   "footX": 0.4514,
-   "height": 1.0,
-   "aspect": 0.6902
+  "guardian": {
+    "idle": {
+      "file": "guardian-idle.webp",
+      "footX": 0.4514,
+      "height": 1.0,
+      "aspect": 0.6902
+    },
+    "move": {
+      "file": "guardian-move.webp",
+      "footX": 0.5772,
+      "height": 0.8895,
+      "aspect": 0.8839
+    },
+    "guard": {
+      "file": "guardian-guard.webp",
+      "footX": 0.5669,
+      "height": 0.9547,
+      "aspect": 0.723
+    },
+    "attack": {
+      "file": "guardian-attack.webp",
+      "footX": 0.4768,
+      "height": 0.9529,
+      "aspect": 0.9829
+    },
+    "charge": {
+      "file": "guardian-charge.webp",
+      "footX": 0.4382,
+      "height": 0.92,
+      "aspect": 0.801
+    },
+    "release": {
+      "file": "guardian-release.webp",
+      "footX": 0.4596,
+      "height": 0.92,
+      "aspect": 0.9243
+    }
   },
-  "move": {
-   "file": "guardian-move.webp",
-   "footX": 0.5772,
-   "height": 0.8895,
-   "aspect": 0.8839
+  "berserker_black_red": {
+    "idle": {
+      "file": "berserker_black_red-idle.webp",
+      "footX": 0.4613,
+      "height": 1.0,
+      "aspect": 1.0936
+    }
   },
-  "guard": {
-   "file": "guardian-guard.webp",
-   "footX": 0.5669,
-   "height": 0.9547,
-   "aspect": 0.723
+  "berserker_white_red": {
+    "idle": {
+      "file": "berserker_white_red-idle.webp",
+      "footX": 0.4603,
+      "height": 1.0,
+      "aspect": 1.0978
+    }
   },
-  "attack": {
-   "file": "guardian-attack.webp",
-   "footX": 0.4768,
-   "height": 0.9529,
-   "aspect": 0.9829
+  "frames": {
+    "guardian": "guardian/",
+    "guardian_gold": "guardian_gold/",
+    "berserker_black_red": "berserker_black_red/",
+    "berserker_white_red": "berserker_white_red/"
   },
-  "charge": {
-   "file": "guardian-charge.webp",
-   "footX": 0.4382,
-   "height": 0.92,
-   "aspect": 0.801
-  },
-  "release": {
-   "file": "guardian-release.webp",
-   "footX": 0.4596,
-   "height": 0.92,
-   "aspect": 0.9243
+  "guardian_gold": {
+    "idle": {
+      "file": "guardian_gold-idle.webp",
+      "footX": 0.4496,
+      "height": 1.0,
+      "aspect": 0.6865
+    },
+    "move": {
+      "file": "guardian_gold-move.webp",
+      "footX": 0.5674,
+      "height": 0.8885,
+      "aspect": 0.8831
+    },
+    "guard": {
+      "file": "guardian_gold-guard.webp",
+      "footX": 0.5686,
+      "height": 0.9538,
+      "aspect": 0.7198
+    },
+    "attack": {
+      "file": "guardian_gold-attack.webp",
+      "footX": 0.4701,
+      "height": 0.9519,
+      "aspect": 0.9798
+    },
+    "charge": {
+      "file": "guardian_gold-charge.webp",
+      "footX": 0.4321,
+      "height": 0.92,
+      "aspect": 0.8013
+    },
+    "release": {
+      "file": "guardian_gold-release.webp",
+      "footX": 0.4603,
+      "height": 0.92,
+      "aspect": 0.9226
+    }
   }
- },
- "berserker_black_red": {
-  "idle": {
-   "file": "berserker_black_red-idle.webp",
-   "footX": 0.4613,
-   "height": 1.0,
-   "aspect": 1.0936
-  }
- },
- "berserker_white_red": {
-  "idle": {
-   "file": "berserker_white_red-idle.webp",
-   "footX": 0.4603,
-   "height": 1.0,
-   "aspect": 1.0978
-  }
- },
- "frames": {
-  "guardian": "guardian/",
-  "guardian_gold": "guardian_gold/"
- },
- "guardian_gold": {
-  "idle": {
-   "file": "guardian_gold-idle.webp",
-   "footX": 0.4496,
-   "height": 1.0,
-   "aspect": 0.6865
-  },
-  "move": {
-   "file": "guardian_gold-move.webp",
-   "footX": 0.5674,
-   "height": 0.8885,
-   "aspect": 0.8831
-  },
-  "guard": {
-   "file": "guardian_gold-guard.webp",
-   "footX": 0.5686,
-   "height": 0.9538,
-   "aspect": 0.7198
-  },
-  "attack": {
-   "file": "guardian_gold-attack.webp",
-   "footX": 0.4701,
-   "height": 0.9519,
-   "aspect": 0.9798
-  },
-  "charge": {
-   "file": "guardian_gold-charge.webp",
-   "footX": 0.4321,
-   "height": 0.92,
-   "aspect": 0.8013
-  },
-  "release": {
-   "file": "guardian_gold-release.webp",
-   "footX": 0.4603,
-   "height": 0.92,
-   "aspect": 0.9226
-  }
- }
 }
