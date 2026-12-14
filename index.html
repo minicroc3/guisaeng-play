@@ -7,17 +7,18 @@
   <link rel="icon" href="data:,">
   <style>@font-face{font-family:Noto Sans KR;src:url(./fonts/noto-sans-kr.woff2)format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:Jua;src:url(./fonts/jua.woff2)format("woff2");font-display:swap}</style>
   <title>귀생 · 만물포식록</title>
-  <script type="module" crossorigin src="./assets/main-0yQzwul4.js"></script>
+  <script type="module" crossorigin src="./assets/main-CcSgVEB9.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/game-btnTf5lA.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-CxchoEVP.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-DgykrwZS.css">
 </head>
 <body>
   <main class="portrait landscape" aria-label="귀생">
     <!-- 타이틀: 키아트 + 로고 + 「터치하여 시작」. 시작하면 사냥 화면이 메인(사냥은 멈추지 않음) -->
-    <section id="home-screen" class="title-screen" aria-label="타이틀" hidden>
+    <!-- 2026-12-14 사용자: 앱을 열면 바로 타이틀. 그림을 다 불러올 때까지 「불러오는 중…」, 끝나면 「터치하여 시작」 -->
+    <section id="home-screen" class="title-screen has-art booting" aria-label="타이틀">
       <canvas id="home-art" aria-label="붉은 달 아래 흑귀"></canvas>
-      <img class="title-logo" id="title-logo" alt="귀생 만물포식록">
-      <button type="button" id="resume-hunt" class="title-start"><span id="resume-label">터치하여 시작</span></button>
+      <img class="title-logo" id="title-logo" src="./ui/title/logo.webp" alt="귀생 만물포식록">
+      <button type="button" id="resume-hunt" class="title-start" disabled><span id="resume-label">불러오는 중…</span></button>
       <button type="button" id="menu-button" hidden aria-expanded="false">☰</button>
       <div class="home-menu" role="menu" hidden></div>
       <button type="button" class="goal-banner" id="goal-home" hidden></button>
@@ -75,7 +76,7 @@
       <button type="button" id="fusion-button" aria-label="합체" disabled><b>합체</b><small id="fusion-state"></small></button>
     </footer>
     </section>
-    <p class="boot" role="status">풀숲을 불러오는 중…</p>
+    <p class="boot" role="status" hidden></p>
     <section class="lx" id="training-screen" aria-label="수련의 길" hidden></section>
     <nav class="sub-tabs" aria-label="성장 메뉴" hidden>
       <div class="left"><button type="button" class="nav-btn back" data-sub-back aria-label="홈으로">‹ 뒤로</button><h1 id="sub-title">성장·진화</h1></div>

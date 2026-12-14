@@ -2,8 +2,15 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>귀생</title>
-<style>html,body{margin:0;height:100%;background:#0b0a10;display:grid;place-items:center}img{width:min(60vw,360px)}</style>
-</head><body><img src="ui/title/logo.webp" alt="귀생">
+<style>
+/* 2026-12-14 사용자: 앱을 열자마자 타이틀 화면 — 게임(index.html) 타이틀과 같은 그림·자리로 「불러오는 중…」 */
+html,body{margin:0;height:100%;overflow:hidden;background:#0d070c url("ui/title/keyart.webp") center/cover no-repeat}
+body::after{content:"";position:fixed;inset:0;background:url("ui/skin/dim-vignette.webp") center/100% 100% no-repeat;pointer-events:none}
+img{position:fixed;z-index:1;top:3.6vh;left:calc(5.6vh + env(safe-area-inset-left));width:76.9vh;max-width:40vw;filter:drop-shadow(0 6px 12px #000c)}
+p{position:fixed;z-index:1;left:0;right:0;bottom:8.7vh;margin:0;text-align:center;color:#fff1d0;opacity:.75;font:400 6.2vh/1 Jua,"Noto Sans KR",sans-serif;letter-spacing:.12em;text-shadow:0 0 10px #ff8a3a,0 2px 4px #000}
+@font-face{font-family:Jua;src:url("fonts/jua.woff2") format("woff2")}
+</style>
+</head><body><img src="ui/title/logo.webp" alt="귀생"><p>불러오는 중…</p>
 <script>
 // 앱 시작점: 최신 빌드 번호를 캐시 없이 확인하고 그 빌드로 연다(수정 사항이 거의 바로 보이게).
 // 확인이 안 되면(오프라인 등) 그냥 연다.
