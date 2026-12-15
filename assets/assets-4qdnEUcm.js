@@ -1,0 +1,1 @@
+var e=new URL(`./`,document.baseURI),t=new URLSearchParams(location.search).get(`v`)??``,n=e=>t&&/\.\w+$/.test(new URL(e,document.baseURI).pathname)?`${e}${e.includes(`?`)?`&`:`?`}v=${t}`:e,r=t=>n(new URL(t,e).href);async function i(e){let t=new Image;return t.src=r(e),await t.decode(),t}export{n as i,r as n,i as r,t};
