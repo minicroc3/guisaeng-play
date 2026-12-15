@@ -1,0 +1,208 @@
+{
+ "claw_slash": {
+  "size": [
+   384,
+   384
+  ],
+  "anchor": [
+   192,
+   192
+  ],
+  "loop": false,
+  "frames": [
+   "01.webp",
+   "02.webp",
+   "03.webp",
+   "04.webp",
+   "05.webp",
+   "06.webp",
+   "07.webp",
+   "08.webp"
+  ],
+  "ms": [
+   40,
+   40,
+   45,
+   55,
+   55,
+   50,
+   45,
+   50
+  ]
+ },
+ "crit_impact": {
+  "size": [
+   384,
+   192
+  ],
+  "anchor": [
+   192,
+   150
+  ],
+  "loop": false,
+  "frames": [
+   "01.webp",
+   "02.webp",
+   "03.webp",
+   "04.webp",
+   "05.webp",
+   "06.webp",
+   "07.webp",
+   "08.webp",
+   "09.webp",
+   "10.webp"
+  ],
+  "ms": [
+   40,
+   45,
+   50,
+   55,
+   55,
+   55,
+   60,
+   60,
+   65,
+   65
+  ]
+ },
+ "fire_tornado": {
+  "size": [
+   230,
+   384
+  ],
+  "anchor": [
+   115,
+   360
+  ],
+  "loop": true,
+  "frames": [
+   "01.webp",
+   "02.webp",
+   "03.webp",
+   "04.webp",
+   "05.webp",
+   "06.webp",
+   "07.webp",
+   "08.webp",
+   "09.webp",
+   "10.webp",
+   "11.webp",
+   "12.webp"
+  ],
+  "ms": [
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70
+  ]
+ },
+ "hit_spark": {
+  "size": [
+   256,
+   256
+  ],
+  "anchor": [
+   128,
+   128
+  ],
+  "loop": false,
+  "frames": [
+   "01.webp",
+   "02.webp",
+   "03.webp",
+   "04.webp",
+   "05.webp",
+   "06.webp"
+  ],
+  "ms": [
+   35,
+   40,
+   45,
+   45,
+   50,
+   55
+  ]
+ },
+ "kill_burst": {
+  "size": [
+   384,
+   384
+  ],
+  "anchor": [
+   192,
+   192
+  ],
+  "loop": false,
+  "frames": [
+   "01.webp",
+   "02.webp",
+   "03.webp",
+   "04.webp",
+   "05.webp",
+   "06.webp",
+   "07.webp",
+   "08.webp",
+   "09.webp",
+   "10.webp"
+  ],
+  "ms": [
+   45,
+   45,
+   50,
+   55,
+   55,
+   60,
+   65,
+   65,
+   70,
+   75
+  ]
+ },
+ "meteor_blast": {
+  "size": [
+   384,
+   384
+  ],
+  "anchor": [
+   192,
+   320
+  ],
+  "loop": false,
+  "frames": [
+   "01.webp",
+   "02.webp",
+   "03.webp",
+   "04.webp",
+   "05.webp",
+   "06.webp",
+   "07.webp",
+   "08.webp",
+   "09.webp",
+   "10.webp",
+   "11.webp",
+   "12.webp"
+  ],
+  "ms": [
+   45,
+   45,
+   50,
+   50,
+   60,
+   60,
+   65,
+   65,
+   70,
+   70,
+   75,
+   80
+  ]
+ }
+}
