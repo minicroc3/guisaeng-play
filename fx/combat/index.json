@@ -166,6 +166,37 @@
    75
   ]
  },
+ "lightning_strike": {
+  "size": [
+   192,
+   384
+  ],
+  "anchor": [
+   96,
+   360
+  ],
+  "loop": false,
+  "frames": [
+   "01.webp",
+   "02.webp",
+   "03.webp",
+   "04.webp",
+   "05.webp",
+   "06.webp",
+   "07.webp",
+   "08.webp"
+  ],
+  "ms": [
+   35,
+   40,
+   45,
+   55,
+   55,
+   55,
+   60,
+   65
+  ]
+ },
  "meteor_blast": {
   "size": [
    384,
