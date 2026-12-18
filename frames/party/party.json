@@ -2,9 +2,9 @@
   "guardian": {
     "idle": {
       "file": "guardian-idle.webp",
-      "footX": 0.4514,
+      "footX": 0.5519,
       "height": 1.0,
-      "aspect": 0.6902
+      "aspect": 0.7146
     },
     "move": {
       "file": "guardian-move.webp",
