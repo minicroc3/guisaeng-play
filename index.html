@@ -7,11 +7,11 @@
   <link rel="icon" href="data:,">
   <style>@font-face{font-family:Noto Sans KR;src:url(./fonts/noto-sans-kr.woff2)format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:Jua;src:url(./fonts/jua.woff2)format("woff2");font-display:swap}@font-face{font-family:Jalnan;src:url(./fonts/jalnan.woff)format("woff");font-display:swap}</style>
   <title>귀생 · 만물포식록</title>
-  <script type="module" crossorigin src="./assets/main-DeBR3EaB.js"></script>
+  <script type="module" crossorigin src="./assets/main-D5k6VExm.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
   <link rel="modulepreload" crossorigin href="./assets/spells-DlbyKoUQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/game-CQf55KgD.js">
+  <link rel="modulepreload" crossorigin href="./assets/game-BUO4BU0G.js">
   <link rel="modulepreload" crossorigin href="./assets/storage-CbBRd5PA.js">
   <link rel="modulepreload" crossorigin href="./assets/battle-fx-C67g4u8Q.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-DUTjbZNf.js">
@@ -45,7 +45,8 @@
         <button type="button" data-quest="missions"><i class="ico" data-ico="side-mission"></i><span>임무</span></button>
         <button type="button" data-quest="events"><i class="ico" data-ico="side-event"></i><span>이벤트</span></button>
         <button type="button" data-dice-hud hidden><i class="ico dice-ico"></i><span>주사위</span></button>
-        <button type="button" data-shop><i class="ico" data-ico="side-deal"></i><span>특가</span></button>
+        <!-- 2026-12-19 사용자: 상점과 특가 자리 바꿈(상점은 위 아이콘 줄, 특가는 펼침 메뉴) -->
+        <button type="button" data-open="shop" data-tab="shop"><i class="ico" data-ico="nav-shop"></i><span>상점</span></button>
         <button type="button" data-open="ranking"><i class="ico" data-ico="side-ranking"></i><span>랭킹</span></button>
       </nav>
       <div class="hud-stage">
@@ -72,7 +73,7 @@
         <button type="button" data-open="talisman" data-tab="talisman"><i class="ico" data-ico="nav-spell"></i><span>요술</span></button>
         <button type="button" data-open="pet" data-tab="pet"><i class="ico" data-ico="nav-pet"></i><span>펫</span></button>
         <button type="button" data-open="adventure" data-tab="adventure"><i class="ico" data-ico="nav-adventure"></i><span>모험</span></button>
-        <button type="button" data-open="shop" data-tab="shop"><i class="ico" data-ico="nav-shop"></i><span>상점</span></button>
+        <button type="button" data-shop><i class="ico" data-ico="side-deal"></i><span>특가</span></button>
       </nav>
     <div class="hud-potions" aria-label="회복 물약" hidden></div>
     <footer class="lower" hidden>
