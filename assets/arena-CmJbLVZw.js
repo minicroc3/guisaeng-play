@@ -1,0 +1,1 @@
+var e=.028,t=.105,n=-.5;function r(e){let t=1.75;return{zoom:t,groundCenter:252,groundTop:-37.714285714285715,groundBottom:132/(2*t),halfWidth:398.368/t}}function i(e,{groundTop:t,groundBottom:n}){return Math.max(t,Math.min(n,e))}function a(e,{halfWidth:t}){return Math.max(-t,Math.min(t,e))}export{i as a,a as i,t as n,r as o,e as r,n as t};
